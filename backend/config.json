@@ -1,0 +1,46 @@
+{
+  "company_name": "Floor Mill",
+  "restricted_zones": [
+    {
+      "id": 1,
+      "name": "Zone A",
+      "x1": 0.6,
+      "y1": 0,
+      "x2": 1,
+      "y2": 0.5,
+      "enabled": false
+    }
+  ],
+  "alarm_rules": {
+    "zone_intrusion": {
+      "enabled": true,
+      "severity": "high",
+      "custom_name": "Unauthorized Zone Entry",
+      "whitelist_enabled": true
+    },
+    "crowd_detection": {
+      "enabled": true,
+      "severity": "high",
+      "custom_name": "Crowd Limit Exceeded",
+      "threshold": 2
+    },
+    "abandoned_object": {
+      "enabled": false,
+      "severity": "medium",
+      "custom_name": "Abandoned Object Detected",
+      "stationary_frames": 29
+    }
+  },
+  "alarm_settings": {
+    "cooldown_seconds": 10,
+    "sound_enabled": true,
+    "visual_flash_enabled": true,
+    "email_enabled": false,
+    "email_recipients": []
+  },
+  "detection_settings": {
+    "confidence_threshold": 0.5,
+    "face_recognition_enabled": true,
+    "face_recognition_threshold": 0.6
+  }
+}
