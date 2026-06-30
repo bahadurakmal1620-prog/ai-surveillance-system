@@ -2,4 +2,10 @@ venv/
 __pycache__/
 .env
 uploads/
+logs/
+authorized_faces/
 *.pt
+*.mp4
+*.avi
+*.mov
+temp_face.jpg
